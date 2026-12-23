@@ -1,101 +1,122 @@
-<h1 align="center"> Felix </h1>
+<h1 align="center">Felix</h1>
 
 <div align="center">
   <blockquote>
     <h3>
-      <b>Software Developer</b>
+      <b>Software Engineer | Full Stack (Node.js • Python • React • TypeScript)</b>
     </h3>
   </blockquote>
+  <p>
+    <a href="https://felix.dev.br"><b>felix.dev.br</b></a> •
+    <a href="https://www.linkedin.com/in/felixstenian/">LinkedIn</a> •
+    <a href="mailto:felixstenian.dev@gmail.com">E-mail</a>
+  </p>
 </div>
-
 
 <br>
 
 <details open>
-<summary>Sobre mim 👈😊</summary>
+<summary><b>🇧🇷 Sobre mim</b></summary>
 
 ---
 
-<div align="center">
-  
-  Olá!! Eu sou o [**Felix, Stenian**](https://felix.tec.br) :wave:😊
+Olá! Eu sou o [**Stenian Felix**](https://felix.dev.br) 👋
 
-</div>
+Sou **Software Engineer Full Stack** com **mais de 6 anos de experiência** construindo, evoluindo e sustentando sistemas corporativos, integrações de APIs REST e aplicações web de ponta a ponta em domínios como manufatura, fintechs, govtech, contabilidade e saúde mental.
 
-<br>
-Sou Software Developer com mais de 5 anos de experiência.
+Atuo com foco em código limpo, arquitetura modular, testes automatizados, performance e aplicação prática de **Inteligência Artificial (LLMs e RAG)** em produtos e fluxos de engenharia.
 
-Tenho experiência em diferentes áreas da TI, minha trajetória profissional inclui funções em desenvolvimento Front-end e Back-end, assistente de infraestrutura em TI e analista de desenvolvimento.
-
-Durante minha carreira, trabalhei em diversos projetos desafiadores onde aprimorei habilidades em JavaScript, TypeScript, GitFlow, arquitetura de software, estruturas de dados, desenvolvimento de aplicações web, entre outras, trabalhei com tecnologias como ReactJS, Next, Styled-components, Angular, NodeJS, ExpressJS, Sequelize ORM, PostgreSQL e MongoDB.
-
-Além de ser um desenvolvedor habilidoso, também sou apaixonado por compartilhar meus conhecimentos com outros desenvolvedores. Acredito que o aprendizado contínuo é fundamental para o sucesso na indústria da tecnologia.
+* **Back-end & Dados:** Node.js, TypeScript, NestJS, Express, Python (FastAPI), APIs REST, WebSockets (Socket.io), PostgreSQL, CockroachDB, MongoDB, Redis, Prisma e Sequelize.
+* **Front-end & UI:** React, Next.js, Angular, TypeScript, Tailwind CSS, Design Systems (Storybook), Ant Design, Chakra UI e Styled-Components.
+* **Qualidade, DevOps & IA:** Jest, pytest, Playwright (E2E), Docker, Docker Compose, GitHub Actions (CI/CD), JWT/OAuth2, Google Gemini API, Anthropic Claude (`tool_use`) e RAG.
 
 </details>
 
 <br>
 
-<details closed>
-<summary>About me 👈😊</summary>
+<details>
+<summary><b>🇺🇸 About me</b></summary>
 
 ---
 
-<div align="center">
+Hey there! I'm [**Stenian Felix**](https://felix.dev.br) 👋
 
-  Hey there!! I am [**Felix, Stenian**](https://felix.tec.br) :wave:😊
-</div>
+I am a **Full Stack Software Engineer** with **over 6 years of experience** building, evolving, and maintaining enterprise systems, REST API integrations, and end-to-end web applications across manufacturing, fintech, govtech, accounting, and mental health domains.
+
+Focused on clean code, modular architecture, automated testing, performance, and practical applications of **Artificial Intelligence (LLMs & RAG)** in products and engineering workflows.
+
+* **Back-end & Data:** Node.js, TypeScript, NestJS, Express, Python (FastAPI), REST APIs, WebSockets (Socket.io), PostgreSQL, CockroachDB, MongoDB, Redis, Prisma, and Sequelize.
+* **Front-end & UI:** React, Next.js, Angular, TypeScript, Tailwind CSS, Design Systems (Storybook), Ant Design, Chakra UI, and Styled-Components.
+* **Quality, DevOps & AI:** Jest, pytest, Playwright (E2E), Docker, Docker Compose, GitHub Actions (CI/CD), JWT/OAuth2, Google Gemini API, Anthropic Claude (`tool_use`), and RAG.
+
+</details>
 
 <br>
-I am a Software Developer with over 5 years of experience.
 
-I have experience in different areas of IT, including Front-end and Back-end development, IT infrastructure assistance, and development analysis.
+<details>
+<summary><b>🇪🇸 Sobre mí</b></summary>
 
-Throughout my career, I have worked on various challenging projects where I honed my skills in JavaScript, TypeScript, GitFlow, software architecture, data structures, web application development, among others. I have worked with technologies such as ReactJS, Next, Styled-components, Angular, NodeJS, ExpressJS, Sequelize ORM, PostgreSQL, and MongoDB.
+---
 
-In addition to being a skilled developer, I am also passionate about sharing my knowledge with other developers. I believe that continuous learning is crucial for success in the technology industry.
+¡Hola! Soy [**Stenian Felix**](https://felix.dev.br) 👋
+
+Soy **Software Engineer Full Stack** con **más de 6 años de experiencia** desarrollando y manteniendo sistemas corporativos, integraciones de APIs REST y aplicaciones web de principio a fin en sectores como manufactura, fintech, govtech, contabilidad y salud mental.
+
+Enfocado en código limpio, arquitectura modular, pruebas automatizadas, rendimiento y aplicación práctica de **Inteligencia Artificial (LLMs y RAG)** en productos y flujos de ingeniería.
+
 </details>
+
+<br>
+
+## 🚀 Projetos em Destaque
+
+* **[my-registers](https://github.com/felixstenian/my-registers)** — Aplicação Full Stack (monorepo) para registro diário de alimentação, hidratação e atividade física via chat com **IA multimodal (Anthropic Claude `tool_use`)**. Stack: Python, FastAPI, SQLAlchemy async, Alembic, PostgreSQL, MinIO (S3), Next.js, React 19, PWA, Playwright E2E, Docker e GitHub Actions (CI/CD).
+* **[my_chat](https://github.com/felixstenian/my_chat)** — Aplicação de salas privadas efêmeras com mensagens e mídia em tempo real (**Socket.io**) e auto-destruição em dupla camada (**Redis TTL + Worker assíncrono**). Stack: NestJS, Next.js, TypeScript, PostgreSQL, Redis, MinIO e Docker Compose.
+
 <br>
 
 ## 🔮 My Techs
-![javascript](https://img.shields.io/badge/javascript-%23FFE953.svg?logo=javascript&logoColor=black&style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql)
-![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
-![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 
-<!-- https://ileriayo.github.io/markdown-badges/ -->
+![JavaScript](https://img.shields.io/badge/JavaScript-%23FFE953.svg?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-%23C21325.svg?style=for-the-badge&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ## 📈 Statistics
-| ![](https://github-readme-stats.vercel.app/api/top-langs/?username=felixstenian&layout=compact&langs_count=8&theme=github_dark) | ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=felixstenian&theme=github_dark) |📈|
-| :-: | :-: | :-: |
-
-
-## :speech_balloon: Contact  
-
 
 <div align="center">
-<a href="https://github.com/felixstenian">
-  <img src="https://img.shields.io/badge/-Github-%23333?style=for-the-badge&logo=github&logoColor=white" target="_blank">
-<a>
-<a href="https://felix-website.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Website-7289DA?style=for-the-badge&logo=googlechrome&logoColor=white" target="_blank">
-</a>
-<a href="mailto:felixstenian@gmail.com">
-  <img src="https://img.shields.io/badge/-Gmail-ff9800?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-</a>
-<a href="https://www.linkedin.com/in/felixstenian/" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-</a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felixstenian&layout=compact&langs_count=8&theme=github_dark" alt="Top Languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=felixstenian&theme=github_dark" alt="Repos per Language" />
 </div>
 
-</br>
+## 💬 Contact
+
+<div align="center">
+  <a href="https://felix.dev.br" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/felixstenian/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:felixstenian.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/felixstenian" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</div>
